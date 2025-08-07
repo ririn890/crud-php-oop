@@ -12,4 +12,6 @@ foreach ($data as $row) {
     }
     echo implode(", ", $parts) . "<br>";
 }
+
+echo"Hi";
 ?>
